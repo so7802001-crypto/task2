@@ -1,0 +1,153 @@
+ 
+ .header{
+   background-image: url(/images/bg-header-desktop.png);
+   width: 100%;
+
+ }
+ .logo {
+    color: #04a380;
+    text-align: center;
+    font-size: 100px; 
+ }
+ .title{
+   text-align: center;
+ }
+ p{
+   color: gray;
+
+ }
+ .buttons{
+  text-align: center;
+  padding: 16px;
+ }
+ .ios{
+   padding: 10px;
+   margin: 3px;
+   border-radius: 20px;
+   border: none;
+   background-color: #04a380;
+   font-size: 12px;
+   font-weight: 500;
+   color: white;
+   box-shadow: 0 3px 10px rgba(0,0,0,0.20);
+
+ }
+ .Mac{
+    padding: 10px;
+     margin: 3px;
+   border-radius: 30px;
+   border: none;
+   background-color: rgb(41, 41, 210);
+   font-size: 12px;
+   font-weight: 500;
+   color: white;
+   box-shadow: 0 3px 10px rgba(0,0,0,0.20);
+
+ }
+
+ .description{
+   text-align: center;
+   padding: 20px;
+   margin: 20px;
+ }
+ 
+ .img1{
+  float: left;
+  width: 50%;
+  clear: both;
+  padding: 10px;
+  margin: 10px;
+ }
+ .parent{
+ float: right;
+ width: 40%;
+ margin: 20px;
+ padding: 20px;
+ }
+.child{
+   padding: 5px;
+   margin: 5px;
+}
+ 
+
+ .description2{
+ text-align: center;
+padding: 10px;
+ margin-top: 40px;
+ margin-bottom: 30px;
+ margin-left: auto;
+ margin-right: auto;
+ }
+ .img2{
+   text-align: center;
+   padding: 5px;
+   margin: 5px;
+ }
+ .child2{
+   display: inline-block;
+   width: 31%;
+   padding: 5px;
+   margin: 5px;
+   text-align: center;
+
+ }
+ .icons{
+   padding: 15px;
+   margin: 20px;
+ }
+ .c{
+   text-align: center;
+   display: inline-block;
+   padding: 35px ;
+   margin: 35px;
+ }
+ 
+
+  .clear{
+   clear: both;
+  }
+  .footer{
+   background-color: rgb(209, 206, 206);
+   width: 100%;
+  }
+  .logo-c{
+   color: #04a380;
+   display: inline-block;
+   font-size: 40px;
+   padding: 20px;
+   width: 40px;
+   
+  }
+  .links{
+   display: inline-block;
+   padding: 20px;
+   margin: 20px;
+  }
+  ._links{
+   display: inline-block;
+   padding: 10px;
+   margin: 20px;
+  }
+  .-links{
+   display: inline-block;
+    margin: 20px;
+    padding: 10px;
+  }
+  .icon{
+  float: right;
+  }
+  .face{
+   display: inline-block;
+   margin: 10px;
+   padding: 10px;
+  }
+  .twi{
+   display: inline-block;
+   margin: 10px;
+   padding: 10px;
+  }
+  .insta{
+   display: inline-block;
+   margin: 10px;
+   padding: 1opx;
+  }
